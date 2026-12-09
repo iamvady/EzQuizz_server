@@ -7,7 +7,7 @@
   </h2>
 </div>
 
-![EzQuiz Server](https://raw.githubusercontent.com/LeDuy0806/EzQuiz-mobile/main/src/assets/images/logo.png)
+![EzQuiz Server](https://raw.githubusercontent.com/iamvady/EzQuiz-mobile/main/src/assets/images/logo.png)
 
 Quizzes là một ứng dụng học tập trực tuyến nhằm tạo ra một môi trường học tập tương tác và thú vị cho giáo viên và học sinh, sinh viên. Với Quizzes, giáo viên có thể tạo ra các bài kiểm tra đang dạng. Học sinh tham gia vào các trò chơi trực tuyến và trả lời câu hỏi trong thời gian thực. Ứng dụng giúp đánh giá kiến thức của người dùng, tăng cường sự tham gia và động lực học tập. Việc tự động chấm điểm giúp giáo viên tiết kiệm thời gian và tập trung vào hỗ trợ học sinh.
 
@@ -25,7 +25,7 @@ Quizzes là một ứng dụng học tập trực tuyến nhằm tạo ra một 
 1. Clone the repo
 
 ```
-   git clone https://github.com/LeDuy0806/EzQuizz_server.git
+   git clone https://github.com/iamvady/EzQuizz_server.git
 ```
 
 2. Install NPM packages
@@ -57,7 +57,7 @@ yarn start
 ```
 
 2. Server API sẽ chạy tại `http://localhost:4000` (hoặc cổng đã chỉ định trong file .env).
-3. Gắn API vào ứng dụng [EzQuiz Mobile](https://github.com/LeDuy0806/EzQuiz-mobile)
+3. Gắn API vào ứng dụng [EzQuiz Mobile](https://github.com/iamvady/EzQuiz-mobile)
 
 ## Các Endpoint API
 
